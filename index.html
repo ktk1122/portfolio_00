@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahzaib Rehman | Network & Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Shahzaib Rehman, a Software and Network Engineer specializing in cloud infrastructure, virtualization, RESTful APIs, and network virtualization.">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- External Resources -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Interactive Network Canvas Background -->
+    <canvas id="network-bg"></canvas>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Shahzaib</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#simulator" class="nav-link">FYP Sandbox</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#academia" class="nav-link">Education</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="Shahzaib_Rehman_Resume.pdf" target="_blank" download="Shahzaib_Rehman_Resume.pdf" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem; margin-left: 1rem;"><i class="fa-solid fa-download"></i> Resume</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <span class="hero-tagline">NETWORK & SOFTWARE ENGINEER</span>
+                        <h1 class="hero-name">Shahzaib Rehman</h1>
+                        <h2 class="hero-subtitle">Specializing in <span class="gradient-text typing-text">Cloud Infrastructure</span></h2>
+                        <p class="hero-desc">
+                            A software engineer with a deep passion for cloud development, network virtualization, and systems orchestration. Bridging the gap between software services and network infrastructure.
+                        </p>
+                        <div class="hero-ctas">
+                            <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="Shahzaib_Rehman_Resume.pdf" target="_blank" download="Shahzaib_Rehman_Resume.pdf" class="btn btn-secondary"><i class="fa-solid fa-download"></i> Resume</a>
+                            <a href="#contact" class="btn btn-secondary">Get In Touch <i class="fa-solid fa-paper-plane"></i></a>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper">
+                        <div class="profile-frame">
+                            <div class="profile-image-container">
+                                <img src="Shahzaib_Rehman.jpeg" alt="Shahzaib Rehman Profile Photo" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=320&auto=format&fit=crop'">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Skills Section -->
+        <section id="about" class="section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="section-number">01.</span> About Me</h2>
+                
+                <div class="about-grid">
+                    <div class="about-desc">
+                        <p>
+                            I graduated with a BSc in **Computer Software Engineering** from the **University of Engineering and Technology, Mardan** (Class of 2026).
+                        </p>
+                        <p>
+                            My professional interest lies at the intersection of network virtualization, cloud native development, and containerized clustering systems. I enjoy configuring complex virtual topologies as much as I love building reliable software APIs.
+                        </p>
+                        <p>
+                            Recently, my team and I were selected for the **KP Research Program** for our innovative work in open-source cloud architectures, designing resilient infrastructures that can scale in low-cost commodity setups.
+                        </p>
+                        <div style="margin-top: 2rem;">
+                            <a href="Shahzaib_Rehman_Resume.pdf" target="_blank" download="Shahzaib_Rehman_Resume.pdf" class="btn btn-primary"><i class="fa-solid fa-file-pdf"></i> Download Resume PDF</a>
+                        </div>
+                    </div>
+                    
+                    <div class="skills-wrapper">
+                        <div>
+                            <h3 class="skill-category-title">Cloud & Virtualization</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Proxmox VE</span>
+                                <span class="skill-tag">Hyperconverged Infrastructure (HCI)</span>
+                                <span class="skill-tag">Clustering & High Availability</span>
+                                <span class="skill-tag">VM & Container Orchestration</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="skill-category-title">Networking Protocols</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">VLAN & Subnetting</span>
+                                <span class="skill-tag">EIGRP & HSRP Routing</span>
+                                <span class="skill-tag">DHCP & NAT Security</span>
+                                <span class="skill-tag">Cisco Router Configurations</span>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="skill-category-title">Systems & Infrastructure</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Load Balancing (HAProxy/Nginx)</span>
+                                <span class="skill-tag">Ceph Software-Defined Storage</span>
+                                <span class="skill-tag">Virtual Private Clouds (VPC)</span>
+                                <span class="skill-tag">Distributed Storage Pools</span>
+                                <span class="skill-tag">Network Automation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FYP Simulator Section -->
+        <section id="simulator" class="section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="section-number">02.</span> FYP Sandbox</h2>
+                <p style="color: var(--text-secondary); max-width: 700px; margin-bottom: 3rem;">
+                    My final year project focuses on building an open-source **Hyperconverged Infrastructure (HCI)** cluster. Below is an interactive sandbox simulating a **3-node Proxmox cluster** with High-Availability VM failovers. Try triggering events to see how nodes distribute workloads dynamically.
+                </p>
+
+                <div class="simulator-container">
+                    <div class="sim-window">
+                        <!-- Header window bar -->
+                        <div class="sim-header">
+                            <div class="sim-dots">
+                                <span class="sim-dot red"></span>
+                                <span class="sim-dot yellow"></span>
+                                <span class="sim-dot green"></span>
+                            </div>
+                            <div class="sim-title">Proxmox VE Cluster Simulator — pve-cluster-rehman</div>
+                            <div style="width: 40px;"></div> <!-- spacer -->
+                        </div>
+                        
+                        <!-- Body Layout -->
+                        <div class="sim-body">
+                            <!-- Left Sidebar nodes list -->
+                            <div class="sim-sidebar">
+                                <span class="sim-sidebar-title">Server Nodes</span>
+                                <div class="sim-node-list">
+                                    <div class="sim-node active" onclick="selectNode('node1')" id="node-tab-node1">
+                                        <span><i class="fa-solid fa-server"></i> pve-node-01</span>
+                                        <span class="status-dot pulse" id="node-status-node1"></span>
+                                    </div>
+                                    <div class="sim-node" onclick="selectNode('node2')" id="node-tab-node2">
+                                        <span><i class="fa-solid fa-server"></i> pve-node-02</span>
+                                        <span class="status-dot pulse" id="node-status-node2"></span>
+                                    </div>
+                                    <div class="sim-node" onclick="selectNode('node3')" id="node-tab-node3">
+                                        <span><i class="fa-solid fa-server"></i> pve-node-03</span>
+                                        <span class="status-dot pulse" id="node-status-node3"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Main Content dashboard -->
+                            <div class="sim-content">
+                                <div class="sim-dashboard-title">
+                                    <h3 id="active-node-name">pve-node-01</h3>
+                                    <span id="active-node-badge">Healthy (Active)</span>
+                                </div>
+                                
+                                <!-- Resource Gauges -->
+                                <div class="sim-metrics">
+                                    <div class="metric-card">
+                                        <div class="metric-label">CPU Usage</div>
+                                        <div class="metric-gauge">
+                                            <svg class="gauge-svg" width="90" height="90" viewBox="0 0 96 96">
+                                                <defs>
+                                                    <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                        <stop offset="0%" stop-color="var(--accent-cyan)" />
+                                                        <stop offset="100%" stop-color="var(--accent-violet)" />
+                                                    </linearGradient>
+                                                </defs>
+                                                <circle class="gauge-bg" cx="48" cy="48" r="40" />
+                                                <circle class="gauge-fill" id="cpu-gauge" cx="48" cy="48" r="40" stroke-dasharray="251.2" stroke-dashoffset="150" />
+                                            </svg>
+                                            <div class="metric-value" id="cpu-value">40%</div>
+                                        </div>
+                                        <div style="font-size: 0.8rem; color: var(--text-muted);" id="cpu-sub">8 Cores active</div>
+                                    </div>
+                                    
+                                    <div class="metric-card">
+                                        <div class="metric-label">RAM Allocated</div>
+                                        <div class="metric-gauge">
+                                            <svg class="gauge-svg" width="90" height="90" viewBox="0 0 96 96">
+                                                <circle class="gauge-bg" cx="48" cy="48" r="40" />
+                                                <circle class="gauge-fill" id="ram-gauge" cx="48" cy="48" r="40" stroke-dasharray="251.2" stroke-dashoffset="100" />
+                                            </svg>
+                                            <div class="metric-value" id="ram-value">60%</div>
+                                        </div>
+                                        <div style="font-size: 0.8rem; color: var(--text-muted);" id="ram-sub">19.2 GB / 32 GB</div>
+                                    </div>
+                                    
+                                    <div class="metric-card">
+                                        <div class="metric-label">Ceph Storage</div>
+                                        <div class="metric-gauge">
+                                            <svg class="gauge-svg" width="90" height="90" viewBox="0 0 96 96">
+                                                <circle class="gauge-bg" cx="48" cy="48" r="40" />
+                                                <circle class="gauge-fill" id="disk-gauge" cx="48" cy="48" r="40" stroke-dasharray="251.2" stroke-dashoffset="75" />
+                                            </svg>
+                                            <div class="metric-value" id="disk-value">70%</div>
+                                        </div>
+                                        <div style="font-size: 0.8rem; color: var(--text-muted);" id="disk-sub">Shared pool disk</div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Operations Control & Terminal -->
+                                <div class="sim-controls">
+                                    <span class="sim-controls-title">Cluster Operations & Orchestration</span>
+                                    <div class="sim-actions">
+                                        <button class="btn btn-secondary" onclick="simulateFailover()"><i class="fa-solid fa-triangle-exclamation"></i> Simulate Node 3 Crash</button>
+                                        <button class="btn btn-secondary" onclick="rebalanceCluster()"><i class="fa-solid fa-shuffle"></i> Migrate & Rebalance</button>
+                                        <button class="btn btn-primary" onclick="resetCluster()"><i class="fa-solid fa-rotate"></i> Reset Cluster</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="sim-terminal" id="sim-terminal">
+                                    <div class="term-line system">[SYSTEM] initializing pve-cluster-rehman...</div>
+                                    <div class="term-line success">[SUCCESS] Cluster quorum established. 3 nodes online. Shared Ceph storage active.</div>
+                                    <div class="term-line info">[INFO] Node pve-node-01 hosting 4 VMs. CPU 42%, RAM 61%.</div>
+                                    <div class="term-line info">[INFO] Node pve-node-02 hosting 3 VMs. CPU 28%, RAM 48%.</div>
+                                    <div class="term-line info">[INFO] Node pve-node-03 hosting 3 VMs. CPU 35%, RAM 52%.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid Section -->
+        <section id="projects" class="section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="section-number">03.</span> Core Projects</h2>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-panel tilt-card">
+                        <div class="project-body">
+                            <div class="project-icon"><i class="fa-solid fa-cubes"></i></div>
+                            <h3 class="project-title">Hyperconverged Infrastructure (HCI) using Open-Source Tools</h3>
+                            <p class="project-desc">
+                                My Final Year Project focusing on building an enterprise-grade cluster platform using cheap commodity hardware. Designed a Proxmox VE multi-node system integrated with a unified software-defined Ceph storage backend, establishing high-availability network failovers, network monitoring, and virtual workloads automation.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Proxmox VE</span>
+                                <span class="project-tag">Ceph Storage</span>
+                                <span class="project-tag">High Availability</span>
+                                <span class="project-tag">Automation Scripts</span>
+                                <span class="project-tag">Virtualization</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#simulator" class="project-link">Test Simulator <i class="fa-solid fa-laptop-code"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card glass-panel tilt-card">
+                        <div class="project-body">
+                            <div class="project-icon"><i class="fa-solid fa-house-laptop"></i></div>
+                            <h3 class="project-title">Cloud-Native IoT Orchestration & API Ingress</h3>
+                            <p class="project-desc">
+                                A secure, containerized cloud controller designed to manage and orchestrate IoT device nodes. Implemented cloud-native networking infrastructure, integrating reverse proxies (Nginx) for SSL termination, role-based API routing, rate limiting to mitigate DDoS vectors, and unified logging across multiple microservice VPC zones.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Cloud-Native API</span>
+                                <span class="project-tag">Ingress Routing</span>
+                                <span class="project-tag">Nginx Ingress</span>
+                                <span class="project-tag">Rate Limiting</span>
+                                <span class="project-tag">Network Security</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="file:///d:/Portfolio/Smart_Home_Design_Justification.docx" class="project-link" target="_blank">View Design Docs <i class="fa-solid fa-file-invoice"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academia & Achievements -->
+        <section id="academia" class="section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="section-number">04.</span> Academia & Journey</h2>
+                
+                <div class="timeline-grid">
+                    <!-- Achievements Timeline -->
+                    <div>
+                        <h3 class="timeline-column-title"><i class="fa-solid fa-user-graduate"></i> Academic Track & Achievements</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <span class="timeline-date">2022 - 2026</span>
+                                <h4 class="timeline-title">BSc in Computer Software Engineering</h4>
+                                <span class="timeline-sub">University of Engineering and Technology, Mardan</span>
+                                <p class="timeline-desc">Focused on advanced computer architecture, networking, cloud systems, and database engineering.</p>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <span class="timeline-date">2024 - Present</span>
+                                <h4 class="timeline-title">KP Research Program Selection</h4>
+                                <span class="timeline-sub">Selected Candidate</span>
+                                <p class="timeline-desc">Honored for our final year project on Hyperconverged Infrastructures using open-source tools to build high-efficiency research environments.</p>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <span class="timeline-date">2022 - 2024</span>
+                                <h4 class="timeline-title">Network Topologies & Lab Projects</h4>
+                                <span class="timeline-sub">Cisco configurations</span>
+                                <p class="timeline-desc">Configured and verified complex networking simulations using EIGRP routing protocols, HSRP router redundancy, secure VLAN trunking, dynamic DHCP relays, and NAT policies.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Academic Performance Grades -->
+                    <div>
+                        <h3 class="timeline-column-title"><i class="fa-solid fa-award"></i> Scholastic Performance Highlights</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 2rem;">
+                            Proven track record of high-performance grades in software, design, and computer communication networks course modules.
+                        </p>
+                        
+                        <div class="grades-grid">
+                            <div class="grade-card glass-panel">
+                                <div class="grade-info">
+                                    <span class="grade-name">Web Engineering</span>
+                                    <span class="grade-code">CMP-4712</span>
+                                </div>
+                                <span class="grade-badge">A</span>
+                            </div>
+                            
+                            <div class="grade-card glass-panel">
+                                <div class="grade-info">
+                                    <span class="grade-name">Computer Network Lab</span>
+                                    <span class="grade-code">CMP-3721</span>
+                                </div>
+                                <span class="grade-badge">A</span>
+                            </div>
+                            
+                            <div class="grade-card glass-panel">
+                                <div class="grade-info">
+                                    <span class="grade-name">Operating Systems Lab</span>
+                                    <span class="grade-code">CMP-3511</span>
+                                </div>
+                                <span class="grade-badge">A</span>
+                            </div>
+                            
+                            <div class="grade-card glass-panel">
+                                <div class="grade-info">
+                                    <span class="grade-name">Software Project Management</span>
+                                    <span class="grade-code">CMP-4822</span>
+                                </div>
+                                <span class="grade-badge">A</span>
+                            </div>
+                            
+                            <div class="grade-card glass-panel">
+                                <div class="grade-info">
+                                    <span class="grade-name">Human Computer Interaction</span>
+                                    <span class="grade-code">CMP-4512</span>
+                                </div>
+                                <span class="grade-badge">A</span>
+                            </div>
+                            
+                            <div class="grade-card glass-panel">
+                                <div class="grade-info">
+                                    <span class="grade-name">Info Communication Tech</span>
+                                    <span class="grade-code">CMP-1101</span>
+                                </div>
+                                <span class="grade-badge">A</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="section-number">05.</span> Get In Touch</h2>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <p class="contact-info-desc">
+                            I am currently open to internship, associate, and engineering roles in **Network Engineering**, **Cloud Integration**, and **Software Engineering**.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <a href="mailto:shahzaibrehman318@gmail.com" class="contact-card glass-panel">
+                                <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-card-text">
+                                    <span class="contact-card-label">Email Me</span>
+                                    <span class="contact-card-value">shahzaibrehman318@gmail.com</span>
+                                </div>
+                            </a>
+                            
+                            <div class="contact-card glass-panel">
+                                <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-card-text">
+                                    <span class="contact-card-label">Location</span>
+                                    <span class="contact-card-value">Khyber Pakhtunkhwa, Pakistan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div>
+                        <form class="contact-form" id="contact-form" action="#" method="POST" onsubmit="handleFormSubmit(event)">
+                            <div class="form-group">
+                                <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+                                <label for="name" class="form-label">Your Name</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="email" class="form-input" placeholder="Your Email" required>
+                                <label for="email" class="form-label">Your Email</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="text" id="subject" class="form-input" placeholder="Subject" required>
+                                <label for="subject" class="form-label">Subject</label>
+                            </div>
+                            
+                            <div class="form-group textarea">
+                                <textarea id="message" class="form-input" placeholder="Message" required></textarea>
+                                <label for="message" class="form-label">Message</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" id="form-submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-text">Designed & Engineered by Shahzaib Rehman</div>
+            <div class="footer-tag">Building robust compute, storage, and networking layers.</div>
+            <div class="footer-links">
+                <a href="mailto:shahzaibrehman318@gmail.com" class="footer-link"><i class="fa-solid fa-envelope"></i></a>
+                <a href="#" class="footer-link"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="footer-link"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div style="font-size: 0.75rem; margin-top: 1rem; color: var(--text-muted);">&copy; 2026 Shahzaib Rehman. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!-- Script Operations -->
+    <script>
+        // --- 1. Navigation Menu Controls ---
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+            menuToggle.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('open');
+                menuToggle.classList.remove('active');
+            });
+        });
+
+        // Header Scroll States
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // --- 2. Typing Micro-Animation ---
+        const typingElement = document.querySelector('.typing-text');
+        const phrases = ['Cloud Infrastructure', 'Network Virtualization', 'Software-Defined Networks', 'Proxmox Clusters'];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function typeEffect() {
+            const currentPhrase = phrases[phraseIndex];
+            
+            if (isDeleting) {
+                typingElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                isDeleting = true;
+                setTimeout(typeEffect, 2000); // pause at full phrase
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                setTimeout(typeEffect, 500); // pause before typing next
+            } else {
+                setTimeout(typeEffect, isDeleting ? 40 : 100);
+            }
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(typeEffect, 1000);
+        });
+
+        // --- 3. Interactive Network Node Background Canvas ---
+        const canvas = document.getElementById('network-bg');
+        const ctx = canvas.getContext('2d');
+        let width, height;
+        let particles = [];
+        let mouse = { x: null, y: null, radius: 150 };
+
+        function resizeCanvas() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        window.addEventListener('mousemove', (e) => {
+            mouse.x = e.x;
+            mouse.y = e.y;
+        });
+        window.addEventListener('mouseleave', () => {
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * window.innerWidth;
+                this.y = Math.random() * window.innerHeight;
+                this.vx = (Math.random() - 0.5) * 0.4;
+                this.vy = (Math.random() - 0.5) * 0.4;
+                this.size = Math.random() * 2 + 1;
+            }
+
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+
+                if (this.x < 0 || this.x > width) this.vx *= -1;
+                if (this.y < 0 || this.y > height) this.vy *= -1;
+
+                // Mouse interaction
+                if (mouse.x != null && mouse.y != null) {
+                    let dx = this.x - mouse.x;
+                    let dy = this.y - mouse.y;
+                    let dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < mouse.radius) {
+                        let force = (mouse.radius - dist) / mouse.radius;
+                        this.x += (dx / dist) * force * 2;
+                        this.y += (dy / dist) * force * 2;
+                    }
+                }
+            }
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(0, 245, 255, 0.25)';
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            particles = [];
+            resizeCanvas();
+            const count = Math.min(Math.floor((width * height) / 15000), 120);
+            for (let i = 0; i < count; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, width, height);
+            
+            particles.forEach((p, index) => {
+                p.update();
+                p.draw();
+
+                for (let j = index + 1; j < particles.length; j++) {
+                    const p2 = particles[j];
+                    const dx = p.x - p2.x;
+                    const dy = p.y - p2.y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+
+                    if (dist < 120) {
+                        ctx.beginPath();
+                        ctx.strokeStyle = `rgba(0, 245, 255, ${0.12 - dist / 1000})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.moveTo(p.x, p.y);
+                        ctx.lineTo(p2.x, p2.y);
+                        ctx.stroke();
+                    }
+                }
+            });
+            requestAnimationFrame(animateParticles);
+        }
+
+        initParticles();
+        animateParticles();
+
+        // --- 4. Interactive Proxmox Cluster Simulator Logic ---
+        const nodesData = {
+            node1: { name: 'pve-node-01', status: 'Healthy (Active)', cpu: 42, ram: 60, disk: 70, cores: '8 Cores active', ramText: '19.2 GB / 32 GB', healthy: true },
+            node2: { name: 'pve-node-02', status: 'Healthy (Active)', cpu: 28, ram: 48, disk: 70, cores: '6 Cores active', ramText: '15.3 GB / 32 GB', healthy: true },
+            node3: { name: 'pve-node-03', status: 'Healthy (Active)', cpu: 35, ram: 52, disk: 70, cores: '6 Cores active', ramText: '16.6 GB / 32 GB', healthy: true }
+        };
+
+        let selectedNodeId = 'node1';
+        let failoverActive = false;
+
+        function selectNode(nodeId) {
+            selectedNodeId = nodeId;
+            
+            // Remove active classes
+            document.querySelectorAll('.sim-node').forEach(node => node.classList.remove('active'));
+            document.getElementById(`node-tab-${nodeId}`).classList.add('active');
+            
+            updateNodeDashboard();
+        }
+
+        function updateNodeDashboard() {
+            const data = nodesData[selectedNodeId];
+            
+            document.getElementById('active-node-name').textContent = data.name;
+            const badge = document.getElementById('active-node-badge');
+            badge.textContent = data.status;
+            
+            if (data.healthy) {
+                badge.className = '';
+                badge.style.background = 'rgba(34, 197, 94, 0.1)';
+                badge.style.color = '#22c55e';
+            } else {
+                badge.className = 'failed';
+                badge.style.background = 'rgba(239, 68, 68, 0.1)';
+                badge.style.color = '#ef4444';
+            }
+            
+            // Update Gauges (CPU, RAM, DISK)
+            updateGauge('cpu-gauge', 'cpu-value', data.cpu);
+            updateGauge('ram-gauge', 'ram-value', data.ram);
+            updateGauge('disk-gauge', 'disk-value', data.disk);
+            
+            document.getElementById('cpu-sub').textContent = data.cores;
+            document.getElementById('ram-sub').textContent = data.ramText;
+        }
+
+        function updateGauge(gaugeId, valId, percent) {
+            const circle = document.getElementById(gaugeId);
+            const text = document.getElementById(valId);
+            
+            // Max stroke dash is 251.2
+            const offset = 251.2 - (251.2 * percent) / 100;
+            circle.style.strokeDashoffset = offset;
+            text.textContent = `${percent}%`;
+        }
+
+        function logTerminal(message, type = 'info') {
+            const terminal = document.getElementById('sim-terminal');
+            const now = new Date();
+            const timeStr = `[${now.toTimeString().split(' ')[0]}]`;
+            
+            const line = document.createElement('div');
+            line.className = `term-line ${type}`;
+            line.textContent = `${timeStr} ${message}`;
+            
+            terminal.appendChild(line);
+            terminal.scrollTop = terminal.scrollHeight;
+        }
+
+        function simulateFailover() {
+            if (failoverActive) {
+                logTerminal('CRITICAL: Failover simulation already active. Reset the cluster first.', 'warning');
+                return;
+            }
+            
+            failoverActive = true;
+            
+            logTerminal('WARNING: Artificially interrupting power to pve-node-03...', 'warning');
+            
+            // Step 1: Update Node 3 Data to Offline
+            nodesData.node3.healthy = false;
+            nodesData.node3.status = 'Offline (Failover Triggered)';
+            nodesData.node3.cpu = 0;
+            nodesData.node3.ram = 0;
+            nodesData.node3.cores = '0 Cores active';
+            nodesData.node3.ramText = '0 GB / 32 GB';
+            
+            document.getElementById('node-status-node3').className = 'status-dot failed';
+            
+            if (selectedNodeId === 'node3') {
+                updateNodeDashboard();
+            }
+            
+            // HA failover timeline simulation
+            setTimeout(() => {
+                logTerminal('[HA] Heartbeat check failed on pve-node-03. Node state changed: UNKNOWN', 'warning');
+                
+                setTimeout(() => {
+                    logTerminal('[HA] Initiating hardware fencing (STONITH) on pve-node-03...', 'system');
+                    
+                    setTimeout(() => {
+                        logTerminal('[HA] pve-node-03 successfully isolated. Migrating 3 active virtual workloads...', 'info');
+                        
+                        setTimeout(() => {
+                            // Reallocate Node 3 loads to Node 1 & Node 2
+                            nodesData.node1.cpu = 65;
+                            nodesData.node1.ram = 82;
+                            nodesData.node1.cores = '8 Cores active (2 Migrated VMs)';
+                            nodesData.node1.ramText = '26.2 GB / 32 GB';
+                            
+                            nodesData.node2.cpu = 50;
+                            nodesData.node2.ram = 68;
+                            nodesData.node2.cores = '6 Cores active (1 Migrated VM)';
+                            nodesData.node2.ramText = '21.7 GB / 32 GB';
+                            
+                            if (selectedNodeId === 'node1' || selectedNodeId === 'node2') {
+                                updateNodeDashboard();
+                            }
+                            
+                            logTerminal('[HA] VM 101 (Smart Home API Server) successfully spun up on pve-node-01', 'success');
+                            logTerminal('[HA] VM 102 (Database Replica) successfully spun up on pve-node-01', 'success');
+                            logTerminal('[HA] VM 103 (Caching proxy) successfully spun up on pve-node-02', 'success');
+                            logTerminal('[SUCCESS] HA failover finalized. All 3 VMs restored. Quorum degraded but safe.', 'success');
+                        }, 1200);
+                    }, 1000);
+                }, 1000);
+            }, 800);
+        }
+
+        function rebalanceCluster() {
+            if (!failoverActive) {
+                logTerminal('INFO: Cluster is already in optimal balanced configuration.', 'info');
+                return;
+            }
+            
+            logTerminal('INFO: High Availability requires all physical hosts active to rebalance.', 'warning');
+            logTerminal('CRITICAL: Please reset node-03 physical state before migrating workloads.', 'warning');
+        }
+
+        function resetCluster() {
+            failoverActive = false;
+            
+            logTerminal('SYSTEM: Resetting all cluster parameters to normal state...', 'system');
+            
+            nodesData.node1 = { name: 'pve-node-01', status: 'Healthy (Active)', cpu: 42, ram: 60, disk: 70, cores: '8 Cores active', ramText: '19.2 GB / 32 GB', healthy: true };
+            nodesData.node2 = { name: 'pve-node-02', status: 'Healthy (Active)', cpu: 28, ram: 48, disk: 70, cores: '6 Cores active', ramText: '15.3 GB / 32 GB', healthy: true };
+            nodesData.node3 = { name: 'pve-node-03', status: 'Healthy (Active)', cpu: 35, ram: 52, disk: 70, cores: '6 Cores active', ramText: '16.6 GB / 32 GB', healthy: true };
+            
+            document.querySelectorAll('.status-dot').forEach(dot => {
+                dot.className = 'status-dot pulse';
+            });
+            
+            updateNodeDashboard();
+            logTerminal('[SUCCESS] All nodes reported healthy. Normal workload distribution restored.', 'success');
+        }
+
+        // Initialize dashboard gauge visuals
+        updateNodeDashboard();
+
+        // --- 5. Scroll Reveal Intersection Observer ---
+        const revealElements = document.querySelectorAll('.scroll-reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => observer.observe(el));
+
+        // Active link tracking on scroll
+        const sections = document.querySelectorAll('section');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (window.pageYOffset >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // --- 6. Form Submission Simulation ---
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const btn = document.getElementById('form-submit-btn');
+            const originalText = btn.innerHTML;
+            
+            btn.innerHTML = 'Sending... <i class="fa-solid fa-spinner fa-spin"></i>';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.innerHTML = 'Message Sent! <i class="fa-solid fa-circle-check"></i>';
+                btn.style.borderColor = '#22c55e';
+                btn.style.color = '#22c55e';
+                
+                // Clear fields
+                document.getElementById('contact-form').reset();
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.disabled = false;
+                    btn.style.borderColor = '';
+                    btn.style.color = '';
+                }, 3000);
+            }, 1500);
+        }
+
+        // --- 7. Vanilla Tilt Effect implementation ---
+        document.querySelectorAll('.tilt-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+
+                const rotateX = ((y - centerY) / centerY) * -6; // slightly smoother constraint
+                const rotateY = ((x - centerX) / centerX) * 6;
+
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+            });
+
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale3d(1, 1, 1)';
+            });
+        });
+    </script>
+</body>
+
+</html>
